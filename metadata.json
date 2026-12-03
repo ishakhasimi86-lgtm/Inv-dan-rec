@@ -1,0 +1,6 @@
+{
+  "name": "ISH INV & RECEIPT",
+  "description": "Aplikasi pengurusan Invois A4 10 template, Resit 4x7 inci, Kod QR dan Kata Laluan luar talian dengan Google Sign-In.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
